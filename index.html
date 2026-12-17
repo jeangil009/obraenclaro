@@ -85,6 +85,18 @@
     .vacio { display: none; text-align: center; color: var(--muted); padding: 20px 8px; }
     footer { margin-top: 10px; text-align: center; color: #8d8778; font-size: 0.75rem; line-height: 1.45; }
     .cat.es-oculto, a.btn.es-oculto { display: none; }
+    .ultimo { margin: 0 0 22px; }
+    .ultimo h2 { display: flex; align-items: center; gap: 8px; }
+    .ultimo h2::before {
+      content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--gold);
+      box-shadow: 0 0 0 3px rgba(232, 184, 74, 0.22);
+    }
+    .etiqueta {
+      display: inline-block; margin: 0 0 8px; padding: 3px 8px; border-radius: 999px;
+      background: #16140c; color: var(--gold); font-size: 0.64rem; font-weight: 750;
+      letter-spacing: 0.1em; text-transform: uppercase;
+    }
+    .ultimo.es-oculto { display: none; }
   </style>
 </head>
 <body>
@@ -106,6 +118,59 @@
 
     <label for="q" class="sr" style="position:absolute;left:-9999px;">Buscar herramienta</label>
     <input id="q" class="buscar" type="search" placeholder="Buscar herramienta o marca" autocomplete="off">
+
+    <!-- LO_ULTIMO_START -->
+    <!-- Para actualizar con un post nuevo: copia arriba la tarjeta nueva tal como está en su categoría,
+         ponle id="p-ASIN" y la etiqueta <span class="etiqueta">Nuevo · Post NN</span>; cambia la etiqueta
+         "Nuevo · Post NN" anterior por "Post NN" y quita las tarjetas de los posts más antiguos (dejar los últimos 5 posts). -->
+    <section class="ultimo" id="lo-ultimo" aria-labelledby="lo-ultimo-titulo">
+      <h2 id="lo-ultimo-titulo">Lo último del reel</h2>
+      <div class="grid">
+        <a class="btn" id="p-B0BLVBMJ7M" data-name="Receptor Huepar LR-8RG para láser de líneas" data-cat="Medición láser y nivel" href="https://www.amazon.com/dp/B0BLVBMJ7M?tag=jeangil05-20" target="_blank" rel="nofollow sponsored noopener">
+          <span class="etiqueta">Nuevo · Post 42</span>
+          <div class="name">Receptor Huepar LR-8RG para láser de líneas</div>
+          <p class="desc">encuentra la línea roja o verde a pleno sol, hasta 60 m, y con flechas te dice si subir o bajar en la mira (±1/17 in). Pita a 90 dB, trae prensa e imán. Solo para láseres de líneas Huepar con modo pulso.</p>
+          <div class="cta">Ver en Amazon</div>
+        </a>
+        <a class="btn" id="p-B08QW7K1JJ" data-name="Probador de tomacorrientes Klein Tools RT250" data-cat="Pruebas eléctricas" href="https://www.amazon.com/dp/B08QW7K1JJ?tag=jeangil05-20" target="_blank" rel="nofollow sponsored noopener">
+          <span class="etiqueta">Post 41</span>
+          <div class="name">Probador de tomacorrientes Klein Tools RT250</div>
+          <p class="desc">probador con pantalla para tomas de 120 V. Muestra el voltaje, escribe la falla del cableado (vivo y neutro invertidos, tierra o neutro abiertos) y mide en cuánto tiempo se dispara el GFCI. Tiene Auto-Hold para tomas incómodas.</p>
+          <div class="cta">Ver en Amazon</div>
+        </a>
+        <a class="btn" id="p-B01AKX8L0M" data-name="Probador Klein Tools RT210" data-cat="Pruebas eléctricas" href="https://www.amazon.com/dp/B01AKX8L0M?tag=jeangil05-20" target="_blank" rel="nofollow sponsored noopener">
+          <span class="etiqueta">Post 41</span>
+          <div class="name">Probador Klein Tools RT210</div>
+          <p class="desc">versión sencilla con luces, para tomas normales y GFCI.</p>
+          <div class="cta">Ver en Amazon</div>
+        </a>
+        <a class="btn" id="p-B00002255O" data-name="Escuadra Swanson Speed Square de 7&quot;" data-cat="Trazo y marcado" href="https://www.amazon.com/dp/B00002255O?tag=jeangil05-20" target="_blank" rel="nofollow sponsored noopener">
+          <span class="etiqueta">Post 40</span>
+          <div class="name">Escuadra Swanson Speed Square de 7"</div>
+          <p class="desc">escuadra de aluminio para marcar cortes a 90° y 45° en encofrados, formaletas y techos. Esquina maquinada con CNC, talón para apoyarla en el canto o guiar la sierra circular, acabado mate que se lee al sol y cinco herramientas en una. Trae el Blue Book con tablas para techos y escaleras.</p>
+          <div class="cta">Ver en Amazon</div>
+        </a>
+        <a class="btn" id="p-B000IOCN8U" data-name="Escuadra Swanson NA202 métrica" data-cat="Trazo y marcado" href="https://www.amazon.com/dp/B000IOCN8U?tag=jeangil05-20" target="_blank" rel="nofollow sponsored noopener">
+          <span class="etiqueta">Post 40</span>
+          <div class="name">Escuadra Swanson NA202 métrica</div>
+          <p class="desc">la misma Speed Square con marcas en cm y mm y el Blue Book en inglés y español.</p>
+          <div class="cta">Ver en Amazon</div>
+        </a>
+        <a class="btn" id="p-B000GSLKIW" data-name="Calibrador digital NEIKO 01407A" data-cat="Medición de precisión" href="https://www.amazon.com/dp/B000GSLKIW?tag=jeangil05-20" target="_blank" rel="nofollow sponsored noopener">
+          <span class="etiqueta">Post 39</span>
+          <div class="name">Calibrador digital NEIKO 01407A</div>
+          <p class="desc">calibrador digital de 150 mm (6 pulgadas) para revisar en obra el espesor de tubos, perfiles y láminas y el diámetro de pernos. Mide por fuera, por dentro, profundidad y escalones, lee 0.01 mm y cambia entre milímetros, pulgadas y fracciones con un botón. Acero inoxidable, pantalla grande y estuche rígido.</p>
+          <div class="cta">Ver en Amazon</div>
+        </a>
+        <a class="btn" id="p-B001H8VI1O" data-name="Libreta Rite in the Rain Transit N.º 303" data-cat="Libretas de campo" href="https://www.amazon.com/dp/B001H8VI1O?tag=jeangil05-20" target="_blank" rel="nofollow sponsored noopener">
+          <span class="etiqueta">Post 38</span>
+          <div class="name">Libreta Rite in the Rain Transit N.º 303</div>
+          <p class="desc">libreta todo clima de bolsillo para anotar cotas, niveles y levantamientos en obra. El papel repele agua, sudor, grasa y lodo, y no se deshace cuando se moja. 64 páginas de 4 5/8 x 7 pulgadas, con columnas a un lado y cuadrícula al otro. Tapa flexible y espiral Wire-O que no se deforma en la mochila.</p>
+          <div class="cta">Ver en Amazon</div>
+        </a>
+      </div>
+    </section>
+    <!-- LO_ULTIMO_END -->
 
     <nav class="chips" aria-label="Categorías">
             <a class="chip" href="#medicion-electrica">Medición eléctrica <span>9</span></a>
@@ -760,6 +825,17 @@
           sec.classList.toggle('es-oculto', any === 0);
           shown += any;
         });
+        var ultimo = document.getElementById('lo-ultimo');
+        if (ultimo) {
+          var anyU = 0;
+          ultimo.querySelectorAll('a.btn').forEach(function (btn) {
+            var hay = !t || norm(btn.textContent).indexOf(t) !== -1;
+            btn.classList.toggle('es-oculto', !hay);
+            if (hay) anyU += 1;
+          });
+          ultimo.classList.toggle('es-oculto', anyU === 0);
+          shown += anyU;
+        }
         vacio.style.display = shown ? 'none' : 'block';
       });
     })();
